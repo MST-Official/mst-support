@@ -4,8 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Maintenance Service Tracker official privacy policy and customer support.">
-  <title>MST — Privacy &amp; Support</title>
+  <meta name="description" content="Maintenance Service Tracker official website, privacy policy and customer support.">
+  <meta name="theme-color" content="#090b0d">
+
+  <title>Maintenance Service Tracker — Privacy &amp; Support</title>
 
   <style>
     :root {
@@ -20,6 +22,10 @@
 
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -53,10 +59,11 @@
 
     .brand {
       font-weight: 780;
-      letter-spacing: .04em;
+      letter-spacing: .02em;
     }
 
     .brand b {
+      display: inline-block;
       background: var(--green);
       color: #090b0d;
       padding: 7px 10px;
@@ -67,6 +74,7 @@
     .nav-links {
       display: flex;
       gap: 24px;
+      flex-wrap: wrap;
     }
 
     nav a {
@@ -104,9 +112,19 @@
     }
 
     .intro {
-      max-width: 660px;
+      max-width: 680px;
       font-size: 1.15rem;
       color: var(--muted);
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      font-weight: 650;
+      color: var(--green);
+    }
+
+    .hero {
+      padding: 36px 0;
     }
 
     section {
@@ -123,6 +141,49 @@
       margin: 20px 0;
     }
 
+    .panel h3:first-child {
+      margin-top: 0;
+    }
+
+    .release-note {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 24px 0;
+    }
+
+    .release-note p {
+      margin-bottom: 0;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit, minmax(220px, 1fr)
+      );
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .feature {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .feature h3 {
+      color: var(--green);
+      margin-top: 0;
+    }
+
+    .feature p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
     .buttons {
       display: flex;
       gap: 12px;
@@ -137,6 +198,10 @@
       background: var(--green);
       color: #090b0d;
       font-weight: 720;
+    }
+
+    .button:hover {
+      filter: brightness(1.1);
     }
 
     .muted, footer {
@@ -166,6 +231,30 @@
       outline: 3px solid var(--green);
       outline-offset: 4px;
     }
+
+    @media (max-width: 480px) {
+      nav, main, footer {
+        padding: 20px;
+      }
+
+      .brand {
+        font-size: .95rem;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .panel {
+        padding: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
   </style>
 </head>
 
@@ -179,7 +268,8 @@
     </div>
 
     <div class="nav-links">
-      <a href="#privacy">Privacy policy</a>
+      <a href="#about">About</a>
+      <a href="#privacy">Privacy Policy</a>
       <a href="#support">Support</a>
     </div>
   </nav>
@@ -187,117 +277,342 @@
 
 <main>
 
-  <div class="eyebrow">
-    Official app information
+  <div class="hero">
+
+    <div class="eyebrow">
+      Official App Website
+    </div>
+
+    <h1>
+      Your vehicle.<br>
+      Your data.
+    </h1>
+
+    <p class="tagline">
+      Your vehicle. Your maintenance. Your journey.
+    </p>
+
+    <p class="intro">
+      Maintenance Service Tracker helps you organize
+      vehicle maintenance, mileage, service history,
+      parts, reminders and expenses in one place.
+    </p>
+
+    <p class="intro">
+      Stay informed about your vehicle's condition,
+      keep track of completed services and plan
+      upcoming maintenance with confidence.
+    </p>
+
+    <div class="release-note">
+
+      <strong>Current release — V1.0</strong>
+
+      <p class="muted">
+        MST currently supports motorcycles.
+        Support for additional vehicle types is planned
+        for future releases.
+      </p>
+
+    </div>
+
+    <div class="buttons">
+      <a class="button" href="#support">
+        Get Support
+      </a>
+    </div>
+
   </div>
 
-  <h1>
-    Your motorcycle.<br>
-    Your data.
-  </h1>
+  <section id="about">
 
-  <p class="intro">
-    Maintenance Service Tracker helps you organize
-    maintenance, mileage, service history and expenses.
-    Find out how the app handles your information and
-    get help when you need it.
-  </p>
+    <div class="eyebrow">
+      About MST
+    </div>
+
+    <h2>Maintenance made simple.</h2>
+
+    <p>
+      MST is designed to help vehicle owners maintain
+      organized service records, monitor ownership
+      expenses and stay on top of maintenance schedules.
+    </p>
+
+    <div class="features">
+
+      <div class="feature">
+
+        <h3>Maintenance Planning</h3>
+
+        <p>
+          Create personalized maintenance schedules
+          based on time and mileage.
+        </p>
+
+      </div>
+
+      <div class="feature">
+
+        <h3>Service History</h3>
+
+        <p>
+          Keep a detailed record of completed maintenance,
+          repairs and service activities.
+        </p>
+
+      </div>
+
+      <div class="feature">
+
+        <h3>Expense Tracking</h3>
+
+        <p>
+          Monitor maintenance costs, parts expenses
+          and labor charges.
+        </p>
+
+      </div>
+
+      <div class="feature">
+
+        <h3>Parts &amp; Specifications</h3>
+
+        <p>
+          Maintain your own records of installed parts,
+          accessories and verified fluid specifications.
+        </p>
+
+      </div>
+
+      <div class="feature">
+
+        <h3>Maintenance Reminders</h3>
+
+        <p>
+          Receive local notifications for upcoming
+          maintenance and mileage updates.
+        </p>
+
+      </div>
+
+      <div class="feature">
+
+        <h3>Backup &amp; Restore</h3>
+
+        <p>
+          Export your records and manage your own
+          backup files.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="panel">
+
+      <h3>Designed with privacy in mind</h3>
+
+      <p class="muted">
+        Offline-first. No mandatory account.
+        Your maintenance records are stored locally
+        on your device.
+      </p>
+
+    </div>
+
+  </section>
 
   <section id="privacy">
 
-    <div class="eyebrow">Privacy</div>
+    <div class="eyebrow">
+      Privacy
+    </div>
 
     <h2>Privacy Policy</h2>
 
     <p class="muted">
-      Version 1.0 · Prepared December 11, 2026
+      Version 1.0 · December 11, 2026
     </p>
 
-    <h3>Information you enter</h3>
+    <p>
+      Maintenance Service Tracker, referred to as MST,
+      is designed to help users manage their vehicle
+      maintenance information while maintaining
+      control over their records.
+    </p>
+
+    <p>
+      This policy describes the data handling practices
+      of MST V1, which currently supports motorcycles.
+    </p>
+
+    <h3>1. Information you enter</h3>
 
     <p>
       MST is designed to work without an account.
-      Motorcycle profiles, odometer readings,
-      maintenance plans, specifications, expenses,
-      photos and receipts are stored locally on your device.
+      Vehicle profiles, odometer readings, maintenance
+      plans, service records, specifications, expenses,
+      photos and receipts are stored locally on
+      your device.
+    </p>
+
+    <p>
       The app does not require you to provide your name,
-      email address or phone number to use its core features.
+      email address or phone number to use its core
+      features.
     </p>
 
-    <h3>Permissions and notifications</h3>
+    <h3>2. Device permissions</h3>
 
     <p>
-      The app may request access to your photo library
-      or camera when you choose to add images, and
-      notification permission when you enable reminders.
-      You can manage permissions through your device
-      settings. Reminders are designed to be scheduled locally.
+      MST may request access to your device's photo
+      library or camera when you choose to attach
+      vehicle photos, maintenance images or receipts.
     </p>
-
-    <h3>Backups and sharing</h3>
 
     <p>
-      You can export a backup and choose where to store
-      or share it. Backups may contain your records and
-      attachments. If you choose a third-party storage
-      or sharing service, its own privacy terms apply.
-      Keep backups in a secure location.
+      Notification permission may be requested when
+      you enable maintenance reminders.
+      Reminders are designed to be scheduled locally.
     </p>
 
-    <h3>Advertising, AI and accounts</h3>
+    <p>
+      You can manage or revoke these permissions
+      through your device settings.
+    </p>
+
+    <h3>3. Data storage and offline operation</h3>
+
+    <p>
+      Core maintenance information is stored locally
+      on your device. Internet access is not required
+      for the app's core offline maintenance functions.
+    </p>
+
+    <p>
+      Internet access may be required when opening
+      external privacy information, customer support
+      pages or other external services selected by you.
+    </p>
+
+    <h3>4. Backups and sharing</h3>
+
+    <p>
+      MST allows you to export backup files and
+      choose where to store or share them.
+      These files may contain your vehicle records
+      and attachments.
+    </p>
+
+    <p>
+      Exported backups are not encrypted by MST.
+      You are responsible for storing them in a
+      secure location.
+    </p>
+
+    <p>
+      If you choose to store or share a backup through
+      a third-party storage provider, that provider's
+      own privacy policies and terms apply.
+    </p>
+
+    <h3>5. Advertising, AI and accounts</h3>
 
     <p>
       The iOS V1 release is designed without advertising,
-      mandatory registration, AI processing, or a
-      developer-operated user database. Your records
-      are not intended to be uploaded to a
-      developer-operated server. Device or platform
-      services may operate according to their own
-      privacy settings and policies.
+      mandatory registration, AI processing or a
+      developer-operated user database.
     </p>
 
-    <h3>Data control and retention</h3>
-
     <p>
-      You can edit or delete records in MST.
-      Removing the app may remove its local data;
-      exported backups are separate and remain
-      wherever you saved them.
-      Export a backup before deleting or reinstalling
-      the app.
+      Your maintenance records are not intended
+      to be uploaded to a developer-operated server.
+      Device or platform services may operate according
+      to their own privacy settings and policies.
     </p>
 
-    <h3>Contacting us</h3>
+    <h3>6. Data control, retention and deletion</h3>
 
     <p>
-      If you contact support through Facebook Messenger,
-      information you voluntarily share is used to respond
-      to your request. Facebook and Messenger are
-      operated by Meta and have their own privacy policy.
-      Do not send passwords, payment details or full
-      backups unless necessary and agreed with support.
+      You can edit or delete records within MST.
+      Removing the application may remove its
+      locally stored information.
     </p>
 
-    <h3>Changes to this policy</h3>
+    <p>
+      Exported backups are separate from the app
+      and remain wherever you saved them until
+      you remove them from that location.
+    </p>
 
     <p>
-      This policy will be updated if the app's data
-      handling practices change. For privacy questions
-      or requests, use the support channel below.
+      We recommend creating a verified backup before
+      deleting, reinstalling or transferring the app.
+    </p>
+
+    <h3>7. Customer support</h3>
+
+    <p>
+      If you contact MST support through Facebook
+      Messenger, information you voluntarily share
+      is used to respond to your request.
+    </p>
+
+    <p>
+      Facebook and Messenger are operated by Meta
+      and are subject to their own privacy policies
+      and terms.
+    </p>
+
+    <p>
+      Do not send passwords, payment information,
+      sensitive documents or complete backup files
+      through customer support unless necessary
+      and specifically agreed with support.
+    </p>
+
+    <h3>8. Website hosting</h3>
+
+    <p>
+      This public information website is hosted
+      using GitHub Pages. GitHub may process technical
+      information associated with website visits
+      according to its own privacy practices.
+    </p>
+
+    <p>
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+        GitHub Privacy Statement
+      </a>
+    </p>
+
+    <h3>9. Changes to this policy</h3>
+
+    <p>
+      This policy may be updated when MST introduces
+      new features, additional vehicle types or changes
+      to its data handling practices.
+    </p>
+
+    <p>
+      For privacy questions or requests, please use
+      the official support channel below.
     </p>
 
   </section>
 
   <section id="support">
 
-    <div class="eyebrow">Help Center</div>
+    <div class="eyebrow">
+      Help Center
+    </div>
 
     <h2>Contact Support</h2>
 
     <p>
-      Need help with MST? Send a message with the app
-      version and a brief description of the issue.
-      You do not need to send your motorcycle records.
+      Need help with Maintenance Service Tracker?
+      We welcome your questions, feedback,
+      suggestions and bug reports.
     </p>
 
     <div class="panel">
@@ -316,13 +631,35 @@
           href="https://www.facebook.com/MaintenanceServiceTracker/"
           rel="noopener noreferrer"
         >
-          Open Facebook Support Page
+          Open Facebook Support
         </a>
 
       </div>
 
       <p class="muted" style="margin-top:14px">
-        Facebook may require you to sign in to send a message.
+        Facebook may require you to sign in to
+        send a message.
+      </p>
+
+    </div>
+
+    <div class="panel">
+
+      <h3>When reporting an issue</h3>
+
+      <p>Please include:</p>
+
+      <ul>
+        <li>Your MST application version.</li>
+        <li>Your device model.</li>
+        <li>A brief description of the issue.</li>
+        <li>The steps that reproduce the issue.</li>
+        <li>A screenshot, if appropriate.</li>
+      </ul>
+
+      <p class="muted">
+        Remove any private information from
+        screenshots before sharing them.
       </p>
 
     </div>
@@ -332,15 +669,87 @@
     <details>
 
       <summary>
-        How do I save or restore my records?
+        Which vehicles are currently supported?
+      </summary>
+
+      <p>
+        MST V1 currently supports motorcycles.
+        Additional vehicle types are planned
+        for future releases.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        Can I use MST without an internet connection?
+      </summary>
+
+      <p>
+        Yes. Core maintenance records, service history,
+        expenses and manually entered specifications
+        are designed to work offline.
+        External support and privacy pages require
+        an internet connection.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        Do I need to create an account?
+      </summary>
+
+      <p>
+        No. MST V1 does not require registration
+        or an account to access its core features.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        Where are my records stored?
+      </summary>
+
+      <p>
+        Your maintenance records are stored locally
+        on your device. We recommend regularly
+        exporting backups to a secure location.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        How do I create a backup?
       </summary>
 
       <p>
         Open Settings, then Backup &amp; Restore.
-        Export a backup and keep it somewhere safe.
-        Before restoring, review the confirmation
-        and protect any newer records by exporting
-        them first.
+        Select Create Backup and follow the export
+        instructions. Verify that the exported file
+        is available in your selected storage location.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        How do I restore my records?
+      </summary>
+
+      <p>
+        Open Settings, then Backup &amp; Restore.
+        Select Restore Backup and choose your backup file.
+        Review the backup information carefully.
+        Restoring replaces current records, so export
+        your existing data before continuing.
       </p>
 
     </details>
@@ -353,8 +762,8 @@
 
       <p>
         Check that notifications are enabled for MST
-        in your iPhone settings and review the reminder
-        preferences in the app.
+        in your device settings and review your
+        notification preferences within the app.
       </p>
 
     </details>
@@ -362,13 +771,14 @@
     <details>
 
       <summary>
-        Can I use MST offline?
+        Can I record my own parts and fluid specifications?
       </summary>
 
       <p>
-        Yes. Core maintenance records, history,
-        expenses and manually entered specifications
-        are designed for offline use.
+        Yes. In the current release, open your
+        motorcycle dashboard, select Parts &amp;
+        Accessories, then Parts &amp; Fluid Specifications.
+        Add your verified specifications manually.
       </p>
 
     </details>
@@ -376,14 +786,26 @@
     <details>
 
       <summary>
-        Where can I record a part specification?
+        Where can I find my application version?
       </summary>
 
       <p>
-        Open your motorcycle dashboard, choose
-        Parts &amp; Accessories, then
-        Parts &amp; Fluid Specifications.
-        Add your verified specification manually.
+        Open Settings and select About MST
+        to view the installed application version.
+      </p>
+
+    </details>
+
+    <details>
+
+      <summary>
+        How can I request a new feature?
+      </summary>
+
+      <p>
+        Send your suggestions through our official
+        Facebook support channel. Your feedback
+        helps guide future MST development.
       </p>
 
     </details>
@@ -393,7 +815,26 @@
 </main>
 
 <footer>
-  Maintenance Service Tracker · Privacy &amp; Support · iOS V1
+
+  <strong>Maintenance Service Tracker</strong>
+
+  <p>
+    Your vehicle. Your maintenance. Your journey.
+  </p>
+
+  <p>
+    <a href="#about">About</a>
+    &nbsp;·&nbsp;
+    <a href="#privacy">Privacy Policy</a>
+    &nbsp;·&nbsp;
+    <a href="#support">Support</a>
+  </p>
+
+  <p>
+    &copy; 2026 Maintenance Service Tracker.
+    All rights reserved.
+  </p>
+
 </footer>
 
 </body>
